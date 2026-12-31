@@ -1,3 +1,5 @@
+I am no longer working on this, check out [Terracotta](https://modrinth.com/mod/terracotta-client) if you are looking for something similar 
+
 # DF Vibe
 
 Pull a plot's code into local `.py` files, edit them (you, your AI, whoever), push them back.
